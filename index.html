@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harith Garden and Pest Clinic – Pest Control Chemicals & Equipment Distributor in Chennai</title>
+  
+  <meta name="keywords" content="Harith Garden and Pest Clinic, pest control chemical suppliers Chennai, pest control equipment Chennai, ENVU Bayer distributor, UPL pest solutions Tamil Nadu, Syngenta pest products, bird netting suppliers Chennai, authorized pest control dealers, Sumitomo Bayer pest expert, pest control wholesalers Chennai, pest control training Tamil Nadu" />
+  <meta name="description" content="Harith Garden and Pest Clinic is a leading distributor of pest control chemicals and equipment in Chennai. Authorized dealer for ENVU (formerly Bayer), Syngenta, UPL, Ultima & more. Serving major pest control companies, institutions & corporations since 2016." />
+
+  <!-- OpenGraph Tags -->
+  <meta property="og:title" content="Harith Garden and Pest Clinic – Pest Control Chemicals & Equipment Distributor in Chennai" />
+  <meta property="og:url" content="https://www.harithgpc.com/index.php" />
+  <meta property="og:site_name" content="Harith Garden And Pest Clinic" />
+  <meta property="og:description" content="Harith Garden and Pest Clinic is a leading distributor of pest control chemicals and equipment in Chennai. Authorized dealer for ENVU (formerly Bayer), Syngenta, UPL, Ultima & more. Serving major pest control companies, institutions & corporations since 2016." />
+  <meta property="og:type" content="website" />       
+  <meta property="og:image" content="https://www.harithgpc.com/uploads/images/1749577509271af924e3280763a6fc694387104646.png" />    
+      
+  <link rel="shortcut icon" href="https://www.harithgpc.com/favicon.ico" type="image/x-icon" />
+  <link rel="icon" href="https://www.harithgpc.com/favicon.ico" type="image/x-icon" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+
+  <!-- ─── TOPBAR ─── -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span class="welcome-text"><i data-lucide="user" class="inline-icon"></i> Welcome, <strong id="user-display">Guest</strong></span>
+        <span class="divider">|</span>
+        <span class="delivery-pill"><i data-lucide="truck" class="inline-icon"></i> Shipping all over India</span>
+      </div>
+      <div class="topbar-right">
+        <a href="mailto:info@harithgpc.com"><i data-lucide="mail" class="inline-icon"></i> info@harithgpc.com</a>
+        <a href="tel:9444904349"><i data-lucide="phone" class="inline-icon"></i> +91 9444904349</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+          <i data-lucide="moon" class="theme-icon-dark"></i>
+          <i data-lucide="sun" class="theme-icon-light"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── MAIN HEADER ─── -->
+  <header class="main-header">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="#" class="logo-container">
+        <div class="logo-badge">HG</div>
+        <div class="logo-text">
+          <span class="logo-main">Harith Garden</span>
+          <span class="logo-sub">& Pest Clinic</span>
+        </div>
+      </a>
+
+      <!-- Search Box -->
+      <div class="search-container">
+        <div class="search-wrapper">
+          <i data-lucide="search" class="search-icon"></i>
+          <input type="text" id="product-search" placeholder="Search pest solutions, chemicals, or equipment..." autocomplete="off">
+          <button id="search-clear-btn" class="clear-btn" style="display:none;"><i data-lucide="x"></i></button>
+        </div>
+        <!-- Search Autocomplete Suggestions -->
+        <div id="search-suggestions" class="search-suggestions-dropdown" style="display:none;"></div>
+      </div>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <button id="cart-trigger-btn" class="action-btn cart-btn" aria-label="Open Shopping Cart">
+          <i data-lucide="shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </button>
+        <button id="auth-trigger-btn" class="action-btn auth-btn">
+          <i data-lucide="user-check"></i>
+          <span class="btn-text">Sign In</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── NAVIGATION BAR ─── -->
+  <nav class="navigation-bar">
+    <div class="nav-inner">
+      <ul class="nav-links">
+        <li><a href="#" class="nav-link active" data-category="all">All Solutions</a></li>
+        <li><a href="#" class="nav-link" data-category="envu">ENVU (Bayer)</a></li>
+        <li><a href="#" class="nav-link" data-category="syngenta">Syngenta</a></li>
+        <li><a href="#" class="nav-link" data-category="upl">UPL Ltd</a></li>
+        <li><a href="#" class="nav-link" data-category="ultima">Ultima Search</a></li>
+        <li><a href="#" class="nav-link" data-category="heranba">Heranba</a></li>
+        <li><a href="#" class="nav-link" data-category="aspee">ASPEE</a></li>
+        <li><a href="#" class="nav-link" data-category="foggers">Foggers India</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ─── HERO SECTION ─── -->
+  <section class="hero-section">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge-pill">
+          <i data-lucide="shield-check"></i> Authorized Distributor
+        </div>
+        <h1 class="hero-title">Professional Grade <span class="accent-text">Pest Management</span> & Equipment</h1>
+        <p class="hero-description">Serving India's leading pest control operators, agricultural organizations, and commercial facilities since 2016. Genuine formulations from top global brands.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="cta-primary-btn">Explore Products <i data-lucide="arrow-right"></i></a>
+          <a href="#about" class="cta-secondary-btn">Consult Expert</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Global Brands</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">500+</span>
+            <span class="stat-label">B2B Clients</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Genuine Products</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-carousel">
+          <div class="carousel-slide active">
+            <img src="https://www.harithgpc.com/uploads/images/175370177081f0bbc7ead701bb4b62390a8fbaccd5.png" alt="K-OTHRINE Flow Banner" class="carousel-img">
+            <div class="slide-info">
+              <span class="slide-brand">ENVU (BAYER)</span>
+              <h3 class="slide-name">K-Othrine Flow</h3>
+              <p class="slide-desc">Delivering unmatched insecticide protection.</p>
+            </div>
+          </div>
+          <div class="carousel-slide">
+            <img src="https://www.harithgpc.com/uploads/images/17495778099a2264871651adeed2cd12b604f528e3.jpg" alt="Icon 10WP Banner" class="carousel-img">
+            <div class="slide-info">
+              <span class="slide-brand">SYNGENTA</span>
+              <h3 class="slide-name">Icon® 10WP</h3>
+              <p class="slide-desc">Premium public health insecticide solution.</p>
+            </div>
+          </div>
+          <div class="carousel-slide">
+            <img src="https://www.harithgpc.com/uploads/images/17495776322b9a950fa1d0fb18d8c8e6ed849e8280.jpg" alt="LOC Fogger Banner" class="carousel-img">
+            <div class="slide-info">
+              <span class="slide-brand">FOGGERS INDIA</span>
+              <h3 class="slide-name">LOC Handy Fogger</h3>
+              <p class="slide-desc">Industrial thermal fogging machinery.</p>
+            </div>
+          </div>
+          
+          <!-- Carousel Indicators -->
+          <div class="carousel-indicators">
+            <button class="indicator active" data-slide="0"></button>
+            <button class="indicator" data-slide="1"></button>
+            <button class="indicator" data-slide="2"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TRUST INFO BAR ─── -->
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <div class="trust-pill">
+        <div class="trust-icon-box"><i data-lucide="award"></i></div>
+        <div class="trust-content">
+          <strong>Authorized Dealer</strong>
+          <span>ENVU, Syngenta, UPL & ASPEE</span>
+        </div>
+      </div>
+      <div class="trust-pill">
+        <div class="trust-icon-box"><i data-lucide="shield-alert"></i></div>
+        <div class="trust-content">
+          <strong>Verified Formulations</strong>
+          <span>Certified original batches only</span>
+        </div>
+      </div>
+      <div class="trust-pill">
+        <div class="trust-icon-box"><i data-lucide="truck"></i></div>
+        <div class="trust-content">
+          <strong>Secure Bulk Shipping</strong>
+          <span>Professional hazardous safety packing</span>
+        </div>
+      </div>
+      <div class="trust-pill">
+        <div class="trust-icon-box"><i data-lucide="headset"></i></div>
+        <div class="trust-content">
+          <strong>Expert Consultation</strong>
+          <span>Pest clinic dosage recommendations</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── PRODUCT CATALOG ─── -->
+  <main id="catalog" class="catalog-section">
+    <div class="catalog-inner">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Product Catalog</span>
+          <h2 class="section-title">Explore Premium Formulations</h2>
+        </div>
+        
+        <!-- Filter Controls -->
+        <div class="filter-controls">
+          <div class="search-filter-status" id="filter-status-text" style="display:none;">
+            Showing results for "<span id="filter-search-query"></span>" 
+            <button id="clear-filters-btn" class="pill-btn">Reset Filters <i data-lucide="x"></i></button>
+          </div>
+          
+          <div class="sort-selector-wrapper">
+            <label for="sort-select"><i data-lucide="sliders-horizontal" class="inline-icon"></i> Sort By:</label>
+            <select id="sort-select" class="sort-dropdown">
+              <option value="default">Popularity</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Alphabetical (A-Z)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Catalog Layout Grid -->
+      <div class="catalog-layout">
+        <!-- Sidebar filters -->
+        <aside class="catalog-sidebar">
+          <div class="filter-group">
+            <h3 class="filter-group-title">Brands</h3>
+            <div class="filter-checkbox-list" id="brand-filters-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+          <div class="filter-group">
+            <h3 class="filter-group-title">Product Category</h3>
+            <div class="filter-checkbox-list" id="type-filters-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+          <div class="filter-group">
+            <h3 class="filter-group-title">Toxicity Level</h3>
+            <div class="filter-checkbox-list">
+              <label class="filter-label">
+                <input type="checkbox" name="toxicity" value="Yellow Label" class="filter-checkbox">
+                <span class="custom-check"><span class="toxicity-dot yellow"></span> Yellow (Highly Toxic)</span>
+              </label>
+              <label class="filter-label">
+                <input type="checkbox" name="toxicity" value="Blue Label" class="filter-checkbox">
+                <span class="custom-check"><span class="toxicity-dot blue"></span> Blue (Moderately Toxic)</span>
+              </label>
+              <label class="filter-label">
+                <input type="checkbox" name="toxicity" value="Green Label" class="filter-checkbox">
+                <span class="custom-check"><span class="toxicity-dot green"></span> Green (Slightly Toxic)</span>
+              </label>
+              <label class="filter-label">
+                <input type="checkbox" name="toxicity" value="Equipment" class="filter-checkbox">
+                <span class="custom-check"><span class="toxicity-dot gray"></span> None (Machinery)</span>
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Products Grid Container -->
+        <div class="products-grid-wrapper">
+          <div class="products-tab-headers">
+            <button class="tab-header active" data-tab="all">All Products</button>
+            <button class="tab-header" data-tab="featured">Featured Solutions</button>
+            <button class="tab-header" data-tab="new">New Arrivals</button>
+            <button class="tab-header" data-tab="offers">Special Offers</button>
+          </div>
+
+          <div id="products-grid" class="products-grid">
+            <!-- Dynamically generated product cards -->
+          </div>
+          
+          <!-- Empty State -->
+          <div id="empty-state" class="empty-state-box" style="display: none;">
+            <i data-lucide="alert-circle" class="empty-icon"></i>
+            <h3>No Products Found</h3>
+            <p>We couldn't find any products matching your specific filters or search keywords. Try adjusting your sidebar selections.</p>
+            <button id="reset-empty-btn" class="cta-primary-btn">Reset All Filters</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ─── B2B ENQUIRY / BANNER STRIP ─── -->
+  <section class="enquiry-banner">
+    <div class="enquiry-inner">
+      <div class="enquiry-text">
+        <span class="enquiry-subtitle">Bulk Sales & B2B Orders</span>
+        <h2 class="enquiry-title">Need custom pesticide licensing assistance or bulk commercial quotes?</h2>
+        <p class="enquiry-desc">We offer special distributor pricing packages and GST invoicing for registered pest control companies and corporate partners.</p>
+      </div>
+      <div class="enquiry-action-box">
+        <a href="#about" class="enquiry-btn">Send Enquiry Form <i data-lucide="mail"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT & PEST CLINIC CLINICAL ADVICE ─── -->
+  <section id="about" class="about-section">
+    <div class="about-inner">
+      <div class="about-grid">
+        <div class="about-info-block">
+          <span class="section-subtitle">Harith Pest Clinic</span>
+          <h2 class="about-title">Professional Support Clinic</h2>
+          <p class="about-text">Choosing the right chemical dosage, active ingredient, and safety label is critical for successful pest control operations. At Harith Garden & Pest Clinic, we don't just supply chemicals—we offer complete advice to protect your crops, buildings, and households safely.</p>
+          
+          <div class="faq-accordion">
+            <div class="accordion-item">
+              <button class="accordion-trigger">
+                <span>What are the Toxicity Label classes?</span>
+                <i data-lucide="chevron-down"></i>
+              </button>
+              <div class="accordion-content">
+                <p>Insecticides feature color-coded hazard triangles: Red (Extremely Toxic), Yellow (Highly Toxic), Blue (Moderately Toxic), and Green (Slightly Toxic). Ensure you wear appropriate PPE matching the toxicity rating during use.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger">
+                <span>Do I need a commercial license to purchase?</span>
+                <i data-lucide="chevron-down"></i>
+              </button>
+              <div class="accordion-content">
+                <p>Public health insecticides can be bought by certified pest control operators and corporate organizations. If purchasing for domestic household use, please read the chemical safety guidelines carefully.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-form-block">
+          <h3>Submit a Consultation Enquiry</h3>
+          <form id="consultation-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" required placeholder="9444904349">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" required placeholder="name@company.com">
+            </div>
+            <div class="form-group">
+              <label for="pest-issue">Target Pest / Machine Required</label>
+              <select id="pest-issue">
+                <option value="mosquitoes">Mosquito Control</option>
+                <option value="termites">Termite Prevention</option>
+                <option value="cockroaches">Cockroach / Ant Gel</option>
+                <option value="rodents">Rodent Management</option>
+                <option value="fogging">Thermal Fogging Machines</option>
+                <option value="other">Other Consultation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Detailed message *</label>
+              <textarea id="message" required placeholder="State details of your target pest, acreage, or machine enquiry..."></textarea>
+            </div>
+            <button type="submit" class="submit-form-btn">Submit Request <i data-lucide="send"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-inner grid-4-cols">
+        <!-- Brand -->
+        <div class="footer-brand-col">
+          <div class="logo-container white-logo">
+            <div class="logo-badge">HG</div>
+            <div class="logo-text">
+              <span class="logo-main">Harith Garden</span>
+              <span class="logo-sub">& Pest Clinic</span>
+            </div>
+          </div>
+          <p class="footer-desc">Authorized distributor of pest control formulations, industrial fogging equipment, rodent cages, and bird nets. Serving major operations since 2016.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="Linkedin"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-links-col">
+          <h3 class="footer-title">Shop Brands</h3>
+          <ul class="footer-list">
+            <li><a href="#" class="brand-shortcut" data-brand="ENVU (BAYER)">ENVU (Bayer) Solutions</a></li>
+            <li><a href="#" class="brand-shortcut" data-brand="SYNGENTA">Syngenta Public Health</a></li>
+            <li><a href="#" class="brand-shortcut" data-brand="UPL LTD">UPL Ltd Formulations</a></li>
+            <li><a href="#" class="brand-shortcut" data-brand="ULTIMA SEARCH">Ultima Search Rodenticides</a></li>
+            <li><a href="#" class="brand-shortcut" data-brand="FOGGERS INDIA PVT LTD">Foggers India Machinery</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Support -->
+        <div class="footer-links-col">
+          <h3 class="footer-title">Customer Services</h3>
+          <ul class="footer-list">
+            <li><a href="#about">Submit B2B Enquiry</a></li>
+            <li><a href="#catalog">Safety Data Sheets (SDS)</a></li>
+            <li><a href="#about">Pest Toxicity Labels Info</a></li>
+            <li><a href="#about">Contact Clinical Team</a></li>
+            <li><a href="#catalog">Special Wholesale pricing</a></li>
+          </ul>
+        </div>
+
+        <!-- Support Info Card -->
+        <div class="footer-support-card">
+          <h3 class="footer-title">Customer Support</h3>
+          <div class="support-content">
+            <div class="support-icon"><i data-lucide="phone-call"></i></div>
+            <div class="support-text">
+              <span class="support-label">Direct Hotline</span>
+              <strong class="support-num">+91 9444904349</strong>
+            </div>
+          </div>
+          <p class="support-note">Call us between 9:00 AM and 6:30 PM (IST) for immediate help with chemical selections.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p class="copyright-text">&copy; 2026 - Harith Garden And Pest Clinic. All Rights Reserved.</p>
+        <p class="designer-text">Powered by <a href="http://www.ideacube.in" target="_blank">IDEACUBE INTERACTIVE</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───────────────── OVERLAYS & MODALS ───────────────── -->
+
+  <!-- 1. CART DRAWER -->
+  <div id="cart-drawer" class="drawer-overlay" style="display:none;">
+    <div class="drawer-container">
+      <div class="drawer-header">
+        <h2>Your Shopping Cart</h2>
+        <button id="cart-close-btn" class="close-btn" aria-label="Close Shopping Cart"><i data-lucide="x"></i></button>
+      </div>
+      
+      <div class="drawer-body">
+        <div id="cart-items-list" class="cart-items-container">
+          <!-- Dynamically populated items -->
+        </div>
+
+        <div id="cart-empty-state" class="cart-empty-box">
+          <i data-lucide="shopping-bag" class="empty-icon"></i>
+          <p>Your shopping cart is empty.</p>
+          <button id="cart-shop-now-btn" class="cta-primary-btn">Start Shopping</button>
+        </div>
+      </div>
+
+      <div class="drawer-footer" id="cart-summary-footer" style="display:none;">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₹0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>GST (18%)</span>
+          <span id="cart-gst">₹0.00</span>
+        </div>
+        <div class="summary-row grand-total">
+          <span>Grand Total</span>
+          <span id="cart-total">₹0.00</span>
+        </div>
+
+        <button id="whatsapp-enquire-btn" class="whatsapp-btn">Enquire on WhatsApp <i data-lucide="message-square"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. PRODUCT DETAILS QUICK-VIEW MODAL -->
+  <div id="product-modal" class="modal-overlay" style="display:none;">
+    <div class="product-modal-container">
+      <button id="product-modal-close-btn" class="close-btn"><i data-lucide="x"></i></button>
+      <div id="product-modal-body" class="product-modal-grid">
+        <!-- Dynamically loaded product content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. SIGN-IN MODAL -->
+  <div id="auth-modal" class="modal-overlay" style="display:none;">
+    <div class="auth-modal-container">
+      <button id="auth-close-btn" class="close-btn"><i data-lucide="x"></i></button>
+      
+      <!-- Tab Controls -->
+      <div class="auth-tabs">
+        <button class="auth-tab-btn active" id="tab-login-btn">Sign In</button>
+        <button class="auth-tab-btn" id="tab-register-btn">Create Account</button>
+      </div>
+
+      <div class="auth-forms">
+        <!-- Login Form -->
+        <form id="login-form" class="auth-form active">
+          <h3>Welcome Back</h3>
+          <p class="form-sub">Sign in to your client profile to review purchase history and track active orders.</p>
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" required placeholder="name@company.com">
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" required placeholder="••••••••">
+          </div>
+          <button type="submit" class="auth-submit-btn">Login Securely <i data-lucide="log-in"></i></button>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" class="auth-form">
+          <h3>Create Client Profile</h3>
+          <p class="form-sub">Register your organization details for immediate GST-compliant invoices.</p>
+          <div class="form-group">
+            <label for="reg-name">Full Name / Organization *</label>
+            <input type="text" id="reg-name" required placeholder="E.g., Chennai Pest Solutions Pvt Ltd">
+          </div>
+          <div class="form-group">
+            <label for="reg-email">Email Address *</label>
+            <input type="email" id="reg-email" required placeholder="corporate@company.com">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-password">Password *</label>
+              <input type="password" id="reg-password" required placeholder="At least 6 characters">
+            </div>
+            <div class="form-group">
+              <label for="reg-gstin">GSTIN (Optional)</label>
+              <input type="text" id="reg-gstin" placeholder="33AAAAA0000A1Z1">
+            </div>
+          </div>
+          <button type="submit" class="auth-submit-btn">Register Account <i data-lucide="user-plus"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Wrapper -->
+  <div id="toast-wrapper" class="toast-wrapper"></div>
+
+  <script src="images.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
